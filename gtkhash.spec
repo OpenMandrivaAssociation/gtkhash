@@ -84,6 +84,7 @@ called "Digests" to the file properties dialog.
 %build
 %meson  \
         -Dappstream=true \
+		-Dblake3=false \
         -Dbuild-caja=true \
         -Dbuild-nemo=true \
 %if %{with nautilus}
