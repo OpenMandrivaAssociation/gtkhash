@@ -108,9 +108,8 @@ called "Digests" to the file properties dialog.
 %{_bindir}/gtkhash
 %{_datadir}/applications/org.gtkhash.gtkhash.desktop
 %{_datadir}/glib-2.0/schemas/org.gtkhash.gschema.xml
-%{_datadir}/metainfo/org.gtkhash.gtkhash.appdata.xml
+%{_metainfodir}/org.%{name}.%{name}.metainfo.xml
 %{_datadir}/glib-2.0/schemas/org.gtkhash.plugin.gschema.xml
-%{_iconsdir}/hicolor/*x*/apps/org.gtkhash.gtkhash.png
 %{_iconsdir}/hicolor/scalable/apps/org.gtkhash.gtkhash.svg
 
 %files caja
