@@ -1,8 +1,8 @@
-%bcond_with nautilus
+%bcond_without nautilus
 
 Summary:	GTK+ utility for computing message digests or checksums
 Name:		gtkhash
-Version:	1.5
+Version:	2.1
 Release:	1
 License:	GPLv2+
 Group:		File tools
@@ -16,11 +16,12 @@ BuildRequires:  librsvg2
 BuildRequires:  mhash-devel
 BuildRequires:  pkgconfig(gtk+-3.0)
 BuildRequires:  pkgconfig(libb2)
+BuildRequires:  pkgconfig(libblake3)
+BuildRequires:  pkgconfig(libxxhash)
 BuildRequires:  pkgconfig(libgcrypt)
+BuildRequires:  pkgconfig(zlib)
 
 %if %with nautilus
-# Nautilus support is broken due switch to GTK4, so disable it until fixed. See issue below:
-# https://github.com/tristanheaven/gtkhash/issues/139
 BuildRequires:  pkgconfig(libnautilus-extension-4)
 %endif
 BuildRequires:  pkgconfig(libcaja-extension)
@@ -85,6 +86,11 @@ called "Digests" to the file properties dialog.
         -Dappstream=true \
         -Dbuild-caja=true \
         -Dbuild-nemo=true \
+%if %{with nautilus}
+	-Dbuild-nautilus=true \
+%else
+  	-Dbuild-nautilus=false \
+%endif
         -Dbuild-thunar=true
         
 # compiling nautilus plugin is disabled due upstream bug, not compatibile with nautilus gtk4 yet        
