@@ -9,6 +9,7 @@ Group:		File tools
 URL:            https://github.com/tristanheaven/gtkhash
 Source0:        https://github.com/tristanheaven/%{name}/releases/download/v%{version}/%{name}-%{version}.tar.xz
 
+BuildRequires:  appstream
 BuildRequires:  appstream-util
 BuildRequires:  gettext
 BuildRequires:  meson
