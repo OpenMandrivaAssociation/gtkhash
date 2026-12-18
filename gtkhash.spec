@@ -16,7 +16,7 @@ BuildRequires:  librsvg2
 BuildRequires:  mhash-devel
 BuildRequires:  pkgconfig(gtk+-3.0)
 BuildRequires:  pkgconfig(libb2)
-BuildRequires:  pkgconfig(libblake3)
+#BuildRequires:  pkgconfig(libblake3)
 BuildRequires:  pkgconfig(libxxhash)
 BuildRequires:  pkgconfig(libgcrypt)
 BuildRequires:  pkgconfig(zlib)
